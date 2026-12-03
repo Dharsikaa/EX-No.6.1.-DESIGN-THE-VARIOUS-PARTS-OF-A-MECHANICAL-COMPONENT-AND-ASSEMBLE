@@ -96,9 +96,9 @@ Step 9: Appearance
 Step 10: Drawing
 1.	Move to new and click drawing and make drawing sketches
 
-  		 <img width="285" height="180" alt="image" src="https://github.com/user-attachments/assets/2387a883-4d16-4005-afbd-339362950ee7" />
-  	
-    <img width="282" height="181" alt="image" src="https://github.com/user-attachments/assets/579edb98-4273-434b-a53c-0a0a62d605dc" />
+ 	<img width="285" height="180" alt="image" src="https://github.com/user-attachments/assets/adbbd1df-aeda-48fc-adfb-d3f0d090105a" />
+
+ <img width="282" height="181" alt="image" src="https://github.com/user-attachments/assets/579edb98-4273-434b-a53c-0a0a62d605dc" />
 
 
 ## OUTPUT:
