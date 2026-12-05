@@ -112,6 +112,10 @@ Step 10: Drawing
 
  <img width="282" height="181" alt="image" src="https://github.com/user-attachments/assets/579edb98-4273-434b-a53c-0a0a62d605dc" />
 
+INPUT:
+
+<img width="823" height="727" alt="image" src="https://github.com/user-attachments/assets/4d3a74e0-fce9-4c06-9798-18fbafa6c5ac" />
+
 
 ## OUTPUT:
 <img width="940" height="677" alt="image" src="https://github.com/user-attachments/assets/adbdc051-2abb-4459-8d78-e98f7a5a3ce5" />
